@@ -1,4 +1,6 @@
-# BCMI (mem-mmti-public)
+# BCMI (DEPRECATED)
+
+NOTICE: This repository is being decommisioned. Please use https://github.com/bcgov/nr-bcmi for any contributions to bcmi.
 
 https://mines.nrs.gov.bc.ca/
 
