@@ -1,6 +1,10 @@
-# BCMI (mem-mmti-public)
+# DEPRECATED: BCMI (mem-mmti-public)
+
+This solution is no longer in use. Please see https://github.com/bcgov/nr-bcmi for an actively maintained version of BCMI.
 
 https://mines.nrs.gov.bc.ca/
+
+
 
 ## Introduction
 
